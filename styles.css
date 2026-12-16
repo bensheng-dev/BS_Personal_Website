@@ -225,34 +225,6 @@ nav a:hover {
     gap: 30px; /* Adds spacing between image and text */
 }
 
-/* About page: text flows under image */
-.intro.float-image {
-    display: block;
-    margin-bottom: 0;
-    padding-bottom: 0;
-    position: relative;
-}
-
-.intro.float-image img {
-    float: left;
-    margin-right: 30px;
-    margin-bottom: 0;
-    margin-left: 70px;
-    margin-top: 0;
-    transform: none;
-    height: auto;
-    width: 100%;
-    max-width: 400px;
-}
-
-.intro.float-image .container {
-    display: block;
-    overflow: hidden;
-    margin-right: 70px; /* Match right margin of full-width container */
-    padding-bottom: 0;
-    min-height: 100%;
-}
-
 .intro .eyebrow {
     font-family: var(--mono);
     font-size: 14px;
@@ -375,41 +347,30 @@ nav a:hover {
 .intro.float-image {
     margin: 0;
     padding: 0;
-    position: relative;
-}
-
-.intro.float-image img {
-    position: absolute;
-    top: 0;
-    left: 70px;
-    width: 400px;
-    max-width: 400px;
-    height: 100%;
-    min-height: 100%;
-    object-fit: cover;
-    object-position: top;
-    float: none;
-    margin: 0;
-    transform: none;
 }
 
 .intro.float-image .container {
-    margin-left: calc(70px + 400px + 30px); /* Left margin + image width + gap */
     margin-right: 70px;
-    min-height: 100%;
+    min-width: 0;
+    padding-bottom: 0;
 }
 
+.intro:not(.intro-reverse) > img {
+    box-sizing: border-box;
+    width: min(38vw, 400px);
+    height: auto;
+    aspect-ratio: 1;
+    flex: none;
+    margin: 0 0 0 70px;
+    transform: none;
+    object-position: center 45%;
+    border-radius: 12%;
+}
 .about-content-wrapper .about-full-width {
     margin: 0;
     padding-top: 15px;
     clear: none;
     position: relative;
-}
-
-/* Make image extend to cover both sections */
-.about-content-wrapper .intro.float-image img {
-    height: 100%;
-    bottom: 0;
 }
 
 /* About page full-width paragraph container */
@@ -2153,17 +2114,13 @@ code{
         padding-left: max(20px, env(safe-area-inset-left));
         padding-right: max(20px, env(safe-area-inset-right));
     }
-    .about-content-wrapper .intro.float-image img {
-        position: relative;
-        left: 0;
-        width: 100%;
-        max-width: 100%;
-        height: auto;
-        min-height: 0;
+    .intro:not(.intro-reverse) > img {
+        width: min(100%, 300px);
+        margin: 0 auto;
     }
-    .about-content-wrapper .intro.float-image .container {
-        margin-left: 0;
-        margin-right: 0;
+
+    .intro.float-image .container {
+        margin: 0;
         padding: 0;
     }
     .about-full-width-container {
