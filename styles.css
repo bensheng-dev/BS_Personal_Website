@@ -91,6 +91,7 @@ main {
 
 /* Hamburger Menu Toggle */
 .menu-toggle {
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     background: transparent;
@@ -116,7 +117,7 @@ main {
 }
 
 .menu-toggle.active span:nth-child(1) {
-    transform: rotate(45deg) translate(8.75px, 7px);
+    transform: translateY(10.5px) rotate(45deg);
 }
 
 .menu-toggle.active span:nth-child(2) {
@@ -124,7 +125,7 @@ main {
 }
 
 .menu-toggle.active span:nth-child(3) {
-    transform: rotate(-45deg) translate(8px, -8.25px);
+    transform: translateY(-10.5px) rotate(-45deg);
 }
 
 /* Navigation Menu */
