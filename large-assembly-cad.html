@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Large Assembly CAD Restructure | Benjamin Sheng</title>
+    <!-- Preload Futura Light font to prevent flicker -->
+    <link rel="preload" href="fonts/Futura-Light.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Link to your CSS file here if you have one -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="menu.js"></script>
+</head>
+<body>
+    <header>
+        <a class="btn-custom" href = "index.html">Benjamin Sheng</a>
+        <button class="menu-toggle" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro intro-reverse project-overview">
+            <div class="container">
+                <p class="eyebrow">UBC Solar / Aeroshell</p>
+                <h1>Large Assembly CAD Restructure</h1>
+                <p class="project-description">Restructured a 100+ component SolidWorks assembly and improved loading speed by 50%.</p>
+            </div>
+            <img src="images/large-assembly-cad.png" alt="Project slide showing the assembly hierarchy, reference planes, and hinge positions">
+        </section>
+
+        <section class="project-overview-details">
+            <h2>Assembly structure</h2>
+            <p>I created a skeleton model with shared reference planes for the chassis, bulkheads, and mounting points so team members could integrate more than 100 components into one SolidWorks assembly.</p>
+            <h2>Hinge and hard points</h2>
+            <p>I built the hinge around the hard points and linkage motion. Each hard point was modeled as a subassembly with its fasteners and spacers. I used mates, configurations, display states, and 3DEXPERIENCE to work with the assembly.</p>
+            <p>The restructure improved assembly loading speed by 50%.</p>
+            <p><a href="images/large-assembly-cad.png">View the full assembly slide</a>.</p>
+            <p><a href="index.html#ubc-solar">Back to UBC Solar projects</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Benjamin Sheng</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/benjamin-sheng-6bab27316/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                    <img src="images/Linkedin.png" alt="LinkedIn" class="social-icon-img">
+                </a>
+                <a href="https://www.instagram.com/ben_sheng10/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                    <img src="images/Instagram.png" alt="Instagram" class="social-icon-img">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

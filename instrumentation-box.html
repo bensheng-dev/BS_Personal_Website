@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Instrumentation Box | Benjamin Sheng</title>
+    <!-- Preload Futura Light font to prevent flicker -->
+    <link rel="preload" href="fonts/Futura-Light.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Link to your CSS file here if you have one -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="menu.js"></script>
+</head>
+<body>
+    <header>
+        <a class="btn-custom" href = "index.html">Benjamin Sheng</a>
+        <button class="menu-toggle" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro intro-reverse project-overview">
+            <div class="container">
+                <p class="eyebrow">Race to Alaska / Research Assistant</p>
+                <h1>Instrumentation Box</h1>
+                <p class="project-description">Onboard sensor logging and cloud telemetry for the Race to Alaska.</p>
+            </div>
+            <img src="images/instrumentation-box.png" alt="Inside the instrumentation box, showing sensors, wiring, and data logging hardware">
+        </section>
+
+        <section class="project-overview-details">
+            <h2>Race to Alaska</h2>
+            <p><strong><em>Research Assistant with Professor Steven Rogak.</em></strong> The box sailed from Puget Sound to Ketchikan, Alaska, collecting ocean current data along the way.</p>
+            <h2>The Instrumentation Box</h2>
+            <p>The box combines a <strong>GPS, IMU, and compass</strong> with a <strong>NMEA 2000 spur cable</strong> that reads data from the boat's anemometer and GPS. It logs all data to an <strong>SD card over SPI</strong> for local backup and sends a copy to the cloud through a <strong>Blues IoT network card</strong>.</p>
+            <p><a href="index.html#rogak-research">Back to research projects</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Benjamin Sheng</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/benjamin-sheng-6bab27316/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                    <img src="images/Linkedin.png" alt="LinkedIn" class="social-icon-img">
+                </a>
+                <a href="https://www.instagram.com/ben_sheng10/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                    <img src="images/Instagram.png" alt="Instagram" class="social-icon-img">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1249,7 +1249,6 @@ a.showcase-featured:hover {
     line-height: 1.6;
     color: rgba(224, 225, 221, 0.6);
     margin: 0;
-    font-style: italic;
 }
 
 .showcase-item {
@@ -2925,4 +2924,28 @@ code{
         justify-content: center;
         -webkit-tap-highlight-color: transparent;
     }
+}
+
+.showcase-item-media-diagram img,
+.intro-reverse.project-overview > img {
+    object-fit: contain;
+}
+
+.project-overview-details {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px 48px;
+    color: var(--cream);
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.project-overview-details h2 {
+    font-family: var(--serif-display);
+}
+
+.project-overview-details a {
+    color: var(--cream);
+    text-underline-offset: 0.2em;
 }

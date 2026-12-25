@@ -130,23 +130,32 @@
             <img src="WindTunnelImg/IMG_3844.jpg" alt="spacer image">
         </div>
 
-        <section class="project-showcase project-showcase-solar">
+        <section class="project-showcase project-showcase-solar" id="ubc-solar">
             <div class="showcase-header">
                 <h2 class="showcase-title">UBC Solar / Aeroshell</h2>
                 <p class="showcase-meta">2025 &mdash; Present &middot; Co-Lead</p>
             </div>
             <div class="showcase-body">
-                <div class="showcase-featured showcase-featured-placeholder">
-                    <div class="showcase-featured-media showcase-featured-media-placeholder">
-                        <span class="showcase-featured-caption">CFD SURFACE PRESSURE &middot; FULL BODY</span>
+                <a href="aeroshell-manufacturing.html" class="showcase-featured">
+                    <div class="showcase-featured-media">
+                        <img src="images/aeroshell-manufacturing.png" alt="Front view of the carbon fiber aeroshell in the workshop">
                     </div>
                     <div class="showcase-featured-info">
                         <span class="showcase-tag">Featured</span>
-                        <h3>Aeroshell CFD <span class="showcase-soon">Soon</span></h3>
-                        <p>Full case study coming soon.</p>
+                        <h3>Aeroshell Manufacturing</h3>
+                        <p>From CNC-milled foam tooling to a carbon fiber shell.</p>
                     </div>
-                </div>
+                </a>
                 <div class="showcase-list">
+                    <a href="aeroshell-cfd.html" class="showcase-item">
+                        <div class="showcase-item-media showcase-item-media-diagram">
+                            <img src="images/aeroshell-cfd.png" alt="CFD surface pressure map of the full aeroshell">
+                        </div>
+                        <div class="showcase-item-info">
+                            <h4>Aeroshell CFD <span class="showcase-arrow" aria-hidden="true">&gt;</span></h4>
+                            <p>Full-body surface pressure analysis of the UBC Solar aeroshell.</p>
+                        </div>
+                    </a>
                     <a href="carbonfiberplug.html" class="showcase-item">
                         <div class="showcase-item-media">
                             <img src="CarbonFiberPlugImg/CarbonFiberPlugCover.png" alt="Carbon Fiber Plug">
@@ -165,13 +174,15 @@
                             <p>Curvature, optical distortion, and regulations &mdash; balancing all three.</p>
                         </div>
                     </a>
-                    <div class="showcase-item showcase-item-placeholder">
-                        <div class="showcase-item-media showcase-item-media-placeholder"></div>
-                        <div class="showcase-item-info">
-                            <h4>Manufacturing <span class="showcase-soon">Soon</span></h4>
-                            <p>Full write-up coming soon.</p>
+                    <a href="large-assembly-cad.html" class="showcase-item">
+                        <div class="showcase-item-media showcase-item-media-diagram">
+                            <img src="images/large-assembly-cad.png" alt="Project slide showing the assembly hierarchy, reference planes, and hinge positions">
                         </div>
-                    </div>
+                        <div class="showcase-item-info">
+                            <h4>Large Assembly CAD Restructure <span class="showcase-arrow" aria-hidden="true">&gt;</span></h4>
+                            <p>Restructured a 100+ component SolidWorks assembly and improved loading speed by 50%.</p>
+                        </div>
+                    </a>
                 </div>
             </div>
         </section>
@@ -180,29 +191,29 @@
             <img src="images/SolarCarCover.jpg" alt="spacer image">
         </div>
 
-        <section class="project-showcase project-showcase-rogak">
+        <section class="project-showcase project-showcase-rogak" id="rogak-research">
             <div class="showcase-header">
                 <h2 class="showcase-title">Professor Steve Rogak</h2>
                 <p class="showcase-meta">Research Assistant &middot; 2026 &mdash; Present</p>
             </div>
             <div class="showcase-body">
-                <div class="showcase-featured showcase-featured-placeholder">
-                    <div class="showcase-featured-media showcase-featured-media-placeholder">
-                        <span class="showcase-featured-caption">DATA LOGGING &middot; SENSOR SUITE</span>
+                <a href="instrumentation-box.html" class="showcase-featured">
+                    <div class="showcase-featured-media">
+                        <img src="images/instrumentation-box.png" alt="Inside the instrumentation box, showing sensors, wiring, and data logging hardware">
                     </div>
                     <div class="showcase-featured-info">
                         <h3>Instrumentation Box</h3>
-                        <p>Full case study coming soon.</p>
+                        <p>Onboard sensor logging and cloud telemetry for the Race to Alaska.</p>
                     </div>
-                </div>
+                </a>
                 <div class="showcase-writeup">
                     <div>
                         <h3>Race to Alaska</h3>
-                        <p>[Write about the Race to Alaska competition here &mdash; what it is, and Professor Rogak's involvement.]</p>
+                        <p><strong><em>Research Assistant with Professor Steven Rogak.</em></strong> The box sailed from Puget Sound to Ketchikan, Alaska, collecting ocean current data along the way.</p>
                     </div>
                     <div>
                         <h3>The Instrumentation Box</h3>
-                        <p>[Write about what the instrumentation box measures, how it's built, and why it matters for the race.]</p>
+                        <p>The box combines a <strong>GPS, IMU, and compass</strong> with a <strong>NMEA 2000 spur cable</strong> that reads data from the boat's anemometer and GPS. It logs all data to an <strong>SD card over SPI</strong> for local backup and sends a copy to the cloud through a <strong>Blues IoT network card</strong>.</p>
                     </div>
                 </div>
             </div>
