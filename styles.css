@@ -2926,7 +2926,19 @@ code{
     }
 }
 
-.showcase-item-media-diagram img,
+.project-showcase-solar .showcase-featured-media img,
+.project-showcase-solar .showcase-item-media img {
+    object-position: center;
+}
+
+.project-showcase-solar .showcase-featured-media .showcase-cover-manufacturing {
+    object-position: 43% center;
+}
+
+.project-showcase-solar .showcase-item-media .showcase-cover-jigs {
+    object-position: center 60%;
+}
+
 .intro-reverse.project-overview > img {
     object-fit: contain;
 }

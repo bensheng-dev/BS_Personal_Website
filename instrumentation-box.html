@@ -41,6 +41,9 @@
             <p><strong><em>Research Assistant with Professor Steven Rogak.</em></strong> The box sailed from Puget Sound to Ketchikan, Alaska, collecting ocean current data along the way.</p>
             <h2>The Instrumentation Box</h2>
             <p>The box combines a <strong>GPS, IMU, and compass</strong> with a <strong>NMEA 2000 spur cable</strong> that reads data from the boat's anemometer and GPS. It logs all data to an <strong>SD card over SPI</strong> for local backup and sends a copy to the cloud through a <strong>Blues IoT network card</strong>.</p>
+            <h2>Data acquisition and live display</h2>
+            <p>I wrote the ESP32 Feather firmware in C++ and built the live tracker with HTML, CSS, and JavaScript. Wind measurements from the anemometer are used to calculate apparent wind, true wind, and current.</p>
+            <p>The Blues IoT card transmits every five minutes. The Netlify-hosted tracker retrieves data through the Blues API, parses the JSON response, and displays it on the map and charts. The site handles up to 1,000 data points at a time.</p>
             <p><a href="index.html#rogak-research">Back to research projects</a></p>
         </section>
     </main>
