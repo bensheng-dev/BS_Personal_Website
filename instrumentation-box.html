@@ -29,23 +29,53 @@
     <main>
         <section class="intro intro-reverse project-overview">
             <div class="container">
-                <p class="eyebrow">Race to Alaska / Research Assistant</p>
                 <h1>Instrumentation Box</h1>
-                <p class="project-description">Onboard sensor logging and cloud telemetry for the Race to Alaska.</p>
+                <p class="project-subtitle">Skills: ESP32, C++, NMEA 2000, SPI, HTML, CSS, JavaScript</p>
+                <p class="project-date">Research Assistant &middot; 2026 &ndash; Present</p>
+
+                <p class="project-description">As a research assistant with Professor Steven Rogak, I worked on an instrumentation box for the Race to Alaska. It collected ocean current data on the voyage from Puget Sound to Ketchikan, Alaska.</p>
+                <h2>Project targets</h2>
+                <ol>
+                    <li>Combine onboard sensor readings with the boat’s instrument data.</li>
+                    <li>Keep a local backup of every measurement.</li>
+                    <li>Display the route and wind data on a live tracker.</li>
+                </ol>
             </div>
             <img src="images/instrumentation-box.png" alt="Inside the instrumentation box, showing sensors, wiring, and data logging hardware">
         </section>
 
-        <section class="project-overview-details">
-            <h2>Race to Alaska</h2>
-            <p><strong><em>Research Assistant with Professor Steven Rogak.</em></strong> The box sailed from Puget Sound to Ketchikan, Alaska, collecting ocean current data along the way.</p>
-            <h2>The Instrumentation Box</h2>
-            <p>The box combines a <strong>GPS, IMU, and compass</strong> with a <strong>NMEA 2000 spur cable</strong> that reads data from the boat's anemometer and GPS. It logs all data to an <strong>SD card over SPI</strong> for local backup and sends a copy to the cloud through a <strong>Blues IoT network card</strong>.</p>
-            <h2>Data acquisition and live display</h2>
-            <p>I wrote the ESP32 Feather firmware in C++ and built the live tracker with HTML, CSS, and JavaScript. Wind measurements from the anemometer are used to calculate apparent wind, true wind, and current.</p>
-            <p>The Blues IoT card transmits every five minutes. The Netlify-hosted tracker retrieves data through the Blues API, parses the JSON response, and displays it on the map and charts. The site handles up to 1,000 data points at a time.</p>
-            <p><a href="index.html#rogak-research">Back to research projects</a></p>
+        <section class="project-section">
+            <div class="project-section-content project-story">
+                <div class="project-section-text">
+                    <h2>Onboard Sensors</h2>
+                    <p>The box combines a GPS receiver, an inertial measurement unit (IMU), and a compass. A NMEA 2000 spur cable connects it to the boat’s anemometer and GPS.</p>
+                    <p>I wrote the ESP32 Feather firmware in C++. The box logs readings to an SD card over SPI and sends data to the cloud through a Blues IoT network card every five minutes.</p>
+                </div>
+                <div class="story-photos">
+                    <a href="images/race-boat.jpg"><img src="images/race-boat.jpg" alt="Sailboat taking part in the Race to Alaska" loading="lazy"></a>
+                    <a href="images/sensor-installation.jpg"><img src="images/sensor-installation.jpg" alt="Instrumentation box installed on the boat" loading="lazy"></a>
+                </div>
+            </div>
         </section>
+
+        <section class="project-section">
+            <div class="project-section-content project-story photos-first">
+                <div class="project-section-text">
+                    <h2>Live Tracking</h2>
+                    <p>I built the live tracker with HTML, CSS, and JavaScript. The site runs on Netlify and retrieves readings through the Blues API.</p>
+                    <p>The tracker parses the JSON response and displays the boat’s route alongside wind measurements. It handles up to 1,000 data points at a time.</p>
+                </div>
+                <div class="story-photos">
+                    <a href="images/live-tracker.jpg"><img src="images/live-tracker.jpg" alt="Race tracker showing the route and wind speed over time" loading="lazy"></a>
+                </div>
+            </div>
+        </section>
+
+        <nav class="project-navigation" aria-label="Project navigation">
+            <a href="mechanical-design-jigs.html" class="hero-btn hero-btn-outline" rel="prev">Previous Project</a>
+            <a href="index.html" class="hero-btn hero-btn-outline">Back to Home</a>
+            <a href="sailingeffect.html" class="hero-btn hero-btn-outline" rel="next">Next Project</a>
+        </nav>
     </main>
 
     <footer>

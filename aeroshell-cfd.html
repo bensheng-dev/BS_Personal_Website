@@ -29,20 +29,52 @@
     <main>
         <section class="intro intro-reverse project-overview">
             <div class="container">
-                <p class="eyebrow">UBC Solar / Aeroshell</p>
                 <h1>Aeroshell CFD</h1>
-                <p class="project-description">Full-body surface pressure analysis of the UBC Solar aeroshell.</p>
+                <p class="project-subtitle">Skills: Ansys Fluent, SolidWorks surfacing, CFD analysis</p>
+                <p class="project-date">UBC Solar &middot; 2025 &ndash; Present</p>
+
+                <p class="project-description">I used full-car simulations to compare successive versions of UBC Solar’s aeroshell. I wanted to understand how changes to the body affected pressure, lift, and drag at 90 km/h.</p>
+                <h2>Project targets</h2>
+                <ol>
+                    <li>Prepare the full aeroshell geometry in SolidWorks.</li>
+                    <li>Resolve airflow near the body and in the wake.</li>
+                    <li>Compare lift and drag across design iterations.</li>
+                </ol>
             </div>
             <img src="images/aeroshell-cfd-cover.png" alt="Top-down CFD view of the aeroshell with a green wake against a blue flow field">
         </section>
 
-        <section class="project-overview-details">
-            <h2>Surface pressure</h2>
-            <p>The pressure map shows how surface pressure varies across the canopy, upper body, and twin hulls. The full-body view makes it possible to compare pressure changes around the canopy junction and on the two hulls.</p>
-            <p><a href="images/aeroshell-cfd.png">View the full-body surface pressure map</a>.</p>
-            <p><a href="sailingeffect.html">See the related crosswind CFD study</a>.</p>
-            <p><a href="index.html#ubc-solar">Back to UBC Solar projects</a></p>
+        <section class="project-section">
+            <div class="project-section-content project-story">
+                <div class="project-section-text">
+                    <h2>Surface Pressure</h2>
+                    <p>I ran 3D simulations in Ansys Fluent with 15 million cells, 24 inflation layers near the surface, and additional mesh refinement in the wake.</p>
+                    <p>The pressure map shows how pressure varies around the canopy junction and across the twin hulls.</p>
+                </div>
+                <div class="story-photos">
+                    <a href="images/aeroshell-cfd.png"><img src="images/aeroshell-cfd.png" alt="Surface pressure across the canopy and twin hulls" loading="lazy"></a>
+                </div>
+            </div>
         </section>
+
+        <section class="project-section">
+            <div class="project-section-content project-story photos-first">
+                <div class="project-section-text">
+                    <h2>Design Iterations</h2>
+                    <p>Over two months, I ran more than 11 full-car iterations. The final simulation gave a lift coefficient of −0.17 and a drag area of 0.12 m².</p>
+                    <p><a href="sailingeffect.html">See how I studied the car in crosswinds</a>.</p>
+                </div>
+                <div class="story-photos">
+                    <a href="sailingeffect/CAD_EP9_Isometric.png"><img src="sailingeffect/CAD_EP9_Isometric.png" alt="Isometric view of the UBC Solar aeroshell model" loading="lazy"></a>
+                </div>
+            </div>
+        </section>
+
+        <nav class="project-navigation" aria-label="Project navigation">
+            <a href="aeroshell-manufacturing.html" class="hero-btn hero-btn-outline" rel="prev">Previous Project</a>
+            <a href="index.html" class="hero-btn hero-btn-outline">Back to Home</a>
+            <a href="carbonfiberplug.html" class="hero-btn hero-btn-outline" rel="next">Next Project</a>
+        </nav>
     </main>
 
     <footer>
