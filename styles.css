@@ -519,6 +519,52 @@ a.certification-item:hover .certification-title {
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
+.portfolio-section {
+    scroll-margin-top: 90px;
+}
+
+.portfolio-section .resume-title {
+    font-size: clamp(28px, 4vw, 60px);
+    text-align: left;
+}
+
+.portfolio-viewer {
+    width: 75%;
+    aspect-ratio: 16 / 11;
+    border: 0;
+    border-radius: 4px;
+}
+
+.portfolio-cover {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .portfolio-section {
+        padding: 20px;
+    }
+
+    .portfolio-section .resume-header {
+        gap: 16px;
+    }
+
+    .portfolio-section .resume-title,
+    .portfolio-section .resume-pdf-link {
+        margin: 0;
+    }
+
+    .portfolio-viewer {
+        display: none;
+    }
+
+    .portfolio-cover,
+    .portfolio-cover img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
+
 /* Resume section -alt (carbonfiberplug Plug Tutorial): duplicate for independent styling */
 .resume-section-alt {
     margin: 40px auto;
